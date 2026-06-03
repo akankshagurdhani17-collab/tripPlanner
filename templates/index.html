@@ -1,0 +1,263 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Trip Planner Page:-</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--<form action="" method="post">-->
+<!--    <h1>Enter Trip Details:-</h1>-->
+
+<!--    <label>Enter name:</label>-->
+<!--    <input type="text" name="inp1">-->
+<!--    <br><br>-->
+
+<!--    <label>Enter age:</label>-->
+<!--    <input type="number" name="inp2">-->
+<!--    <br><br>-->
+
+<!--    <label>Enter destination:</label>-->
+<!--    <input type="text" name="inp3">-->
+<!--    <br><br>-->
+
+<!--    <label>Enter number of days:</label>-->
+<!--    <input type="number" name="inp4">-->
+<!--    <br><br>-->
+
+<!--    <label>Enter number of people:</label>-->
+<!--    <input type="number" name="inp5">-->
+<!--    <br><br>-->
+
+<!--    <label>Enter Budget:</label>-->
+<!--    <input type="number" name="inp10">-->
+<!--    <br><br>-->
+
+<!--    <label>Enter season:</label>-->
+<!--    <select name="inp6">-->
+<!--        <option>&#45;&#45;Choose One&#45;&#45;</option>-->
+<!--        <option value="Summer Season">Summer Season</option>-->
+<!--        <option value="Winter Season">Winter Season</option>-->
+<!--        <option value="Rainy season">Rainy season</option>-->
+<!--        <option value="Autumn season">Autumn season</option>-->
+<!--    </select>-->
+<!--    <br><br>-->
+
+<!--    <label>Select type of hotel:</label>-->
+<!--    <select name="inp7">-->
+<!--        <option>&#45;&#45;Choose One&#45;&#45;</option>-->
+<!--        <option value="5 Star">5 Star Hotel</option>-->
+<!--        <option value="3 Star">3 Star Hotel</option>-->
+<!--        <option value="Budget Friendly">Budget Friendly</option>-->
+<!--    </select>-->
+<!--    <br><br>-->
+
+<!--    <label>Select Transport Type:</label>-->
+<!--    <select name="inp8">-->
+<!--        <option>&#45;&#45;Choose One&#45;&#45;</option>-->
+<!--        <option value="Flight">Flight</option>-->
+<!--        <option value="Train">Train</option>-->
+<!--        <option value="bus">Bus</option>-->
+<!--    </select>-->
+<!--    <br><br>-->
+
+<!--    <label>select food choice:</label>-->
+<!--    <select name="inp9">-->
+<!--        <option>&#45;&#45;Choose One&#45;&#45;</option>-->
+<!--        <option value="Vegeterian">Vegeterian</option>-->
+<!--        <option value="Non-Vegeterian">Non-Vegeterian</option>-->
+<!--        <option value="Both">Both</option>-->
+<!--    </select>-->
+<!--    <br><br>-->
+
+<!--    <input type="submit">-->
+
+<!--</form>-->
+<!--</body>-->
+<!--</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trip Planner</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+        min-height:100vh;
+        background: linear-gradient(135deg,#667eea,#764ba2);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        padding:30px;
+    }
+
+    .container{
+        width:100%;
+        max-width:700px;
+        background:white;
+        padding:40px;
+        border-radius:20px;
+        box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    }
+
+    h1{
+        text-align:center;
+        margin-bottom:30px;
+        color:#333;
+    }
+
+    .form-group{
+        margin-bottom:18px;
+    }
+
+    label{
+        display:block;
+        margin-bottom:8px;
+        font-weight:600;
+        color:#444;
+    }
+
+    input,
+    select{
+        width:100%;
+        padding:14px;
+        border:1px solid #ddd;
+        border-radius:10px;
+        font-size:15px;
+        transition:0.3s;
+    }
+
+    input:focus,
+    select:focus{
+        outline:none;
+        border-color:#667eea;
+        box-shadow:0 0 0 4px rgba(102,126,234,0.15);
+    }
+
+    .submit-btn{
+        width:100%;
+        padding:15px;
+        border:none;
+        border-radius:12px;
+        background:linear-gradient(135deg,#667eea,#764ba2);
+        color:white;
+        font-size:18px;
+        font-weight:bold;
+        cursor:pointer;
+        transition:0.3s;
+        margin-top:10px;
+    }
+
+    .submit-btn:hover{
+        transform:translateY(-2px);
+        box-shadow:0 10px 25px rgba(102,126,234,0.3);
+    }
+
+    @media(max-width:600px){
+        .container{
+            padding:25px;
+        }
+
+        h1{
+            font-size:24px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<form action="" method="post">
+
+    <h1>✈️ Trip Planner</h1>
+
+    <div class="form-group">
+        <label>Enter Name</label>
+        <input type="text" name="inp1" placeholder="Your Name">
+    </div>
+
+    <div class="form-group">
+        <label>Enter Age</label>
+        <input type="number" name="inp2" placeholder="Your Age">
+    </div>
+
+    <div class="form-group">
+        <label>Enter Destination</label>
+        <input type="text" name="inp3" placeholder="Destination">
+    </div>
+
+    <div class="form-group">
+        <label>Enter Number of Days</label>
+        <input type="number" name="inp4" placeholder="Trip Duration">
+    </div>
+
+    <div class="form-group">
+        <label>Enter Number of People</label>
+        <input type="number" name="inp5" placeholder="Travelers">
+    </div>
+
+    <div class="form-group">
+        <label>Enter Budget</label>
+        <input type="number" name="inp10" placeholder="Budget">
+    </div>
+
+    <div class="form-group">
+        <label>Select Season</label>
+        <select name="inp6">
+            <option>--Choose One--</option>
+            <option value="Summer Season">Summer Season</option>
+            <option value="Winter Season">Winter Season</option>
+            <option value="Rainy season">Rainy season</option>
+            <option value="Autumn season">Autumn season</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Select Type of Hotel</label>
+        <select name="inp7">
+            <option>--Choose One--</option>
+            <option value="5 Star">5 Star Hotel</option>
+            <option value="3 Star">3 Star Hotel</option>
+            <option value="Budget Friendly">Budget Friendly</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Select Transport Type</label>
+        <select name="inp8">
+            <option>--Choose One--</option>
+            <option value="Flight">Flight</option>
+            <option value="Train">Train</option>
+            <option value="bus">Bus</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Select Food Choice</label>
+        <select name="inp9">
+            <option>--Choose One--</option>
+            <option value="Vegeterian">Vegeterian</option>
+            <option value="Non-Vegeterian">Non-Vegeterian</option>
+            <option value="Both">Both</option>
+        </select>
+    </div>
+
+    <button type="submit" class="submit-btn">
+        Generate Trip Plan 🚀
+    </button>
+
+</form>
+
+</div>
+
+</body>
+</html>

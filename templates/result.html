@@ -1,0 +1,68 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Title</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--{{result | safe}}-->
+<!--</body>-->
+<!--</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trip Result</title>
+
+    <style>
+        .download-btn{
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 12px 24px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<a id="downloadBtn" class="download-btn">
+    ⬇ Download HTML
+</a>
+
+<div id="content">
+    {{ result | safe }}
+</div>
+
+<script>
+    const htmlContent = document.getElementById("content").innerHTML;
+
+    const fullHtml = `
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Downloaded File</title>
+</head>
+<body>
+${htmlContent}
+</body>
+</html>
+`;
+
+    const blob = new Blob([fullHtml], { type: "text/html" });
+
+    document.getElementById("downloadBtn").href =
+        URL.createObjectURL(blob);
+
+    document.getElementById("downloadBtn").download =
+        "trip-plan.html";
+</script>
+
+</body>
+</html>
